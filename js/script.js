@@ -24,14 +24,14 @@ const CONFIG = {
       name: "متجر ياسر جابر التقني",
       icon: "store",
       desc: "متجري الشخصي لعرض التطبيقات والبرامج والمشاريع التقنية التي أقوم بتطويرها.",
-      url: "https://abomiamin-spec.github.io/appweb/#",
+      url: "https://yassirjabeer.github.io/appweb/",
       button: "زيارة الموقع"
     },
     {
       name: "Telegram Proxies",
       icon: "shield",
       desc: "موقع مخصص لعرض بروكسيات تيليجرام وتسهيل الوصول إليها.",
-      url: "https://abomiamin-spec.github.io/telegram-proxies/",
+      url: "https://yassirjabeer.github.io/telegram-proxies/",
       button: "زيارة الموقع"
     }
   ]
